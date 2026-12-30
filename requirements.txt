@@ -1,0 +1,6 @@
+streamlit
+PyPDF2
+transformers==4.44.2
+torch
+scikit-learn
+sentencepiece
